@@ -1,26 +1,24 @@
-# Задание для стажировки Ruby инженера
+# README
 
-Привет! Если ты хочешь стать частью команды Учи.ру в рамках стажёрской программы,
-то тебе необходимо выполнить небольшое тестовое задание. Это нужно, что бы твои
-потенциальные наставники смогли оценить твои навыки и сравнив их с остальными
-кандидатами выбрать лучших из лучших. 
+This README would normally document whatever steps are necessary to get the
+application up and running.
 
-Помни, что работающий продукт важнее количества технологий и красивого кода.
+Things you may want to cover:
 
-Удачи!
+* Ruby version
 
-## Что нужно сделать ?
+* System dependencies
 
-- реализовать сервис, по описанию ниже
-- опубликовать его в своём GitHub репозитарии
-- прислать нам ссылку на опубликованный репозитарий
-- ждать обратной связи :)
+* Configuration
 
-## Требования к проекту
+* Database creation
 
-- полная реализация API, описанного в openapi.yaml
-- **необходимо** использовать технологии:
-  - фреймворк Ruby on Rails
-  - база данных PostgreSQL
-  - Docker
-- проект должен запускаться локально командой `docker compose up`
+* Database initialization
+
+* How to run the test suite
+
+* Services (job queues, cache servers, search engines, etc.)
+
+* Deployment instructions
+
+* ...
